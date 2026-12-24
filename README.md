@@ -1,70 +1,22 @@
-# Getting Started with Create React App
+# MockData Studio
+A browser-only synthetic user dataset generator built with React 19 and Faker.js.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Run locally
+```sh
+npm ci
+npm start
+npm run test:data
+npm run build
+```
 
-## Available Scripts
+## Version 2.0
+- 46 built-in fields, selectable groups, search and custom text/integer/boolean/date/UUID/choice fields.
+- 1–10,000 records, five locales, seed and reference-date reproducibility, regional city/province/postal combinations.
+- Canadian utility template and Alberta-only filter; test account identifiers are intentionally not production identifiers.
+- Browser-local named templates, dark mode, paged preview, code preview.
+- JSON, CSV, SQL (SQLite, PostgreSQL, MySQL, SQL Server), Firebase JSON, XML and native Excel XLSX.
+- CSV formula-injection protection, XML escaping, typed spreadsheet cells and reserved example.com emails.
 
-In the project directory, you can run:
+All processing is local. No real customer data is needed. Region-compatible mock addresses are not validated deliverable addresses; phone values outside North America are generated patterns, not verified unassigned numbers. Financial and utility identifiers are placeholders; the avatar URL uses a reserved example domain. Generated data must not be used for real transactions or contacting people. Edge cases deliberately introduce unusual values.
 
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The legacy Create React App build pipeline is retained for compatibility with the original GitHub Pages deployment. Do not deploy until the changes are approved.
